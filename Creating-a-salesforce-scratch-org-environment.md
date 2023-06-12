@@ -1,3 +1,5 @@
+If you have a SalesForce developer hub created, you can create and run a Scratch Org.  A Scratch Org is actually deployed to Salesforce and is linked to your developer hub.
+
 Run the following command on the command line wherever you want to store the source code:
 
 `sfdx force:project:create -n MyAwesomeProject`
