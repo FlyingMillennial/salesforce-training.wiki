@@ -12,7 +12,7 @@ Now you have a default salesforce project locally.
 
 `SFDX: Open Default Org`
 
-...which will run the code and open a browser window.
+...which will open a browser window.
 
 To view your scratch org and dev hub, use:
 
